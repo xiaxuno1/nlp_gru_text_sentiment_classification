@@ -1,0 +1,6 @@
+/.idea/inspectionProfiles/*.xml
+/logs
+/models
+/data/processed
+/.idea
+/src/__pycache__/*.pyc
